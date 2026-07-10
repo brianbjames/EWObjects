@@ -7,7 +7,6 @@ EW/OBJECTS is a browser-based collaborative modular audio synthesis environment 
 Part of the [Entropy Worship](https://www.entropyworship.com) experimental multimedia platform.
 
 - **Live app:** https://www.entropyworship.com/EW-objects
-- **Source code:** https://github.com/brianbjames/entropy_worship/tree/main/EW-objects
 
 ## Reporting a Bug
 
